@@ -78,7 +78,7 @@ The company behind HelixID: a trust layer for digital credentials and AI agents.
 ## Proof of work
 
 <p align="center">
-  <img src="./assets/impact.svg" width="100%" alt="5,000+ certificates issued as NFT credentials at DgVerse. Partner onboarding 3 months → 1 month (−67%). Document turnaround 1+ month → 2 days (−93%). 2.5× productivity org-wide. $200K/month cloud cost saved." />
+  <img src="./assets/proof-of-work.svg" width="100%" alt="5,000+ certificates issued as NFT credentials at DgVerse. Partner onboarding 3 months → 1 month (−67%). Document turnaround 1+ month → 2 days (−93%). 2.5× productivity org-wide. $200K/month cloud cost saved." />
 </p>
 
 ## The log
