@@ -2,11 +2,14 @@
   <img src="./assets/hero.svg" width="100%" alt="Harish Haridas — Founder · Solution Architect. Co-Founder & CTO @ DgVerse, building HelixID and DgVerse. Prove it solo. Then scale it." />
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/harish-haridas-39929a155/"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=flat-square&logo=linkedin&logoColor=3ddc97" alt="LinkedIn" /></a>
-  <a href="mailto:harishharidas93@gmail.com"><img src="https://img.shields.io/badge/Email-0b1220?style=flat-square&logo=gmail&logoColor=3ddc97" alt="Email" /></a>
-  <a href="https://github.com/helixid"><img src="https://img.shields.io/badge/HelixID-0b1220?style=flat-square&logo=github&logoColor=3ddc97" alt="HelixID" /></a>
-  <a href="https://dgverse.in"><img src="https://img.shields.io/badge/DgVerse-0b1220?style=flat-square&logoColor=3ddc97" alt="DgVerse" /></a>
+<p align="center">
+  <a href="mailto:harishharidas93@gmail.com"><img src="./assets/links/email.svg" height="34" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/harish-haridas-39929a155/"><img src="./assets/links/linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <br />
+  <a href="https://github.com/helixid"><img src="./assets/links/helixid-source.svg" height="34" alt="HelixID source" /></a>
+  <a href="https://docs.helixid.dev"><img src="./assets/links/helixid-docs.svg" height="34" alt="HelixID docs" /></a>
+  <a href="https://app.helixid.dev/"><img src="./assets/links/helixid-app.svg" height="34" alt="HelixID app" /></a>
+  <a href="https://www.dgverse.in/"><img src="./assets/links/dgverse-app.svg" height="34" alt="DgVerse app" /></a>
 </p>
 
 ```jsonc
