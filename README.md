@@ -121,15 +121,25 @@ Deeds and mortgages were processed by hand, with turnaround measured in months.
 
 ## Stack
 
-| | |
-|---|---|
-| **Could teach it** | `React` `Node.js / Express` `Java / Spring Boot` `Tesseract OCR` `NLP document classification` |
-| **AI & agents** | `GPT integration` `LangChain` `Agentic workflows` `Tool orchestration` `RAG` `Prompt engineering` |
-| **Web & API** | `TypeScript` `Next.js` `Python` `GraphQL / Apollo` `REST` `Tailwind` |
-| **Architecture** | `Distributed systems` `Microservices` `HLD / LLD` `Factory & config-driven design` |
-| **Infra & data** | `Docker` `Kubernetes` `Kafka` `RabbitMQ` `AWS` `Azure` `PostgreSQL` `MySQL` `MongoDB` `Prisma` |
-| **Web3 & identity** | `Hedera` `HCS` `DIDs` `W3C VCs (v2)` `Soulbound Tokens` |
-| **Sharpening now** | `AWS architecture` `Platform / DevOps depth` `Spec-driven development` `MCP server patterns` |
+Top to bottom, the way a request travels.
+
+<p>
+  <img src="./assets/stack/interface.svg" height="48" alt="Interface:" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,graphql,apollo" height="48" alt="react, nextjs, ts, tailwind, graphql, apollo" />
+  <br />
+  <img src="./assets/stack/services.svg" height="48" alt="Services:" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,py" height="48" alt="nodejs, express, java, spring, py" />
+  <br />
+  <img src="./assets/stack/ai.svg" height="48" alt="AI and agents: LangChain, Agentic workflows, RAG, Tesseract OCR, NLP models, MCP" />
+  <br />
+  <img src="./assets/stack/data.svg" height="48" alt="Data and events:" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,kafka,rabbitmq" height="48" alt="postgres, mysql, mongodb, prisma, kafka, rabbitmq" />
+  <br />
+  <img src="./assets/stack/infra.svg" height="48" alt="Infra:" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,github,bitbucket" height="48" alt="docker, kubernetes, aws, azure, github, bitbucket" />
+  <br />
+  <img src="./assets/stack/trust.svg" height="48" alt="Trust: Hedera · HCS, W3C VCs, DIDs, Soulbound Tokens, OAuth 2.1 / OIDC, SPIFFE" />
+</p>
 
 <sub>Daily drivers: Claude Code · GitHub Copilot · Cursor</sub>
 
