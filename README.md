@@ -2,9 +2,6 @@
   <img src="./assets/hero.svg" width="100%" alt="Harish Haridas — Founder · Solution Architect. Co-Founder & CTO @ DgVerse, building HelixID and DgVerse. Prove it solo. Then scale it." />
 </p>
 
-I build the first version alone, measure it, and only then ask for a team.
-That's how a regex-and-OCR prototype became an enterprise document-AI platform, and how I'm now building **[HelixID](https://github.com/helixid)** — identity for AI agents.
-
 <p>
   <a href="https://www.linkedin.com/in/harish-haridas-39929a155/"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=flat-square&logo=linkedin&logoColor=3ddc97" alt="LinkedIn" /></a>
   <a href="mailto:harishharidas93@gmail.com"><img src="https://img.shields.io/badge/Email-0b1220?style=flat-square&logo=gmail&logoColor=3ddc97" alt="Email" /></a>
@@ -12,10 +9,73 @@ That's how a regex-and-OCR prototype became an enterprise document-AI platform, 
   <a href="https://dgverse.in"><img src="https://img.shields.io/badge/DgVerse-0b1220?style=flat-square&logoColor=3ddc97" alt="DgVerse" /></a>
 </p>
 
-## Receipts
+```jsonc
+// this profile, as a verifiable credential
+{
+  "type": ["VerifiableCredential", "EngineerProfile"],
+  "issuer": "did:web:github.com:harishharidas93",
+  "credentialSubject": {
+    "name":     "Harish Haridas",
+    "building": "HelixID: identity and authorization for AI agents",
+    "day_job":  "Solution Architect, 10+ years, solo POCs → enterprise platforms",
+    "thesis":   "An agent should prove who it is and what it may do, not just hold a secret.",
+    "ships":    ["distributed platforms", "document AI", "agent identity"]
+  },
+  "proof": "see below ↓"
+}
+```
+
+## What I'm building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 [HelixID](https://github.com/helixid)
+
+Identity and authorization for AI agents, built on **W3C Verifiable Credentials** and **DIDs**. Sits alongside OAuth 2.1 / OIDC and SPIFFE rather than replacing them.
+
+- `did:key` / `did:web` by default
+- TypeScript and Python SDKs · Apache 2.0
+- Plugs into MCP, LangChain, CrewAI, AutoGen, Vertex, n8n
+
+**My part:** Co-Founder, CTO and engineering lead. [Docs →](https://docs.helixid.dev)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [DgVerse](https://dgverse.in)
+
+The company behind HelixID: a trust layer for digital credentials and AI agents.
+
+- Started with verifiable-credential SaaS on **Hedera**
+- Selective disclosure, so holders reveal only what's asked
+- Soulbound-token path for credentials that shouldn't transfer
+
+**My part:** Co-Founder, CTO and engineering lead.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Why not just an API key?</b></summary>
+<br />
+
+| | API key | HelixID |
+|---|---|---|
+| **Who is calling?** | Whoever holds the string | An agent with its own DID |
+| **What may it do?** | Whatever the key can | Only what its credential scopes |
+| **Can anyone verify it?** | Only the issuer | Anyone, against open W3C standards |
+
+</details>
+
+**Also open source:** Mint Bridge, a blueprint for minting NFTs across chains, with a working Hedera integration as the reference.
+
+## Proof of work
 
 <p align="center">
-  <img src="./assets/impact.svg" width="100%" alt="Partner onboarding 3 months → 1 month (−67%). API tutorial rollout 2 months → under a week (−90%). Document turnaround 1+ month → 2 days (−93%). Records per operator 80 → 200+ (2.5×). $200K/month cloud cost saved." />
+  <img src="./assets/impact.svg" width="100%" alt="5,000+ certificates issued as NFT credentials at DgVerse. Partner onboarding 3 months → 1 month (−67%). Document turnaround 1+ month → 2 days (−93%). 2.5× productivity org-wide. $200K/month cloud cost saved." />
 </p>
 
 ## The log
@@ -56,25 +116,19 @@ Deeds and mortgages were processed by hand, with turnaround measured in months.
 
 </details>
 
-## Building now: HelixID
-
-Agents are starting to act on our behalf, and most of them still authenticate with an API key in an env var.
-
-| | API key | HelixID |
-|---|---|---|
-| **Who is calling?** | Whoever holds the string | An agent with its own DID |
-| **What may it do?** | Whatever the key can | Only what its credential scopes |
-| **Can anyone verify it?** | Only the issuer | Anyone, against open W3C standards |
-
-I lead engineering: Verifiable Credentials + DIDs, with integrations for MCP, LangChain, CrewAI, AutoGen, Vertex and n8n.
-
-## Toolbox, by honest depth
+## Stack
 
 | | |
 |---|---|
-| **Could teach it** | `React` `Node.js` `Java / Spring Boot` `OCR pipelines` `NLP document classification` |
-| **Comfortable owning** | `TypeScript` `Next.js` `Python` `GraphQL` `Microservices` `Kafka` `RabbitMQ` `Docker` `Kubernetes` `PostgreSQL` `MongoDB` `LangChain` `RAG` `Agentic workflows` `Hedera` `DIDs` `W3C VCs` |
+| **Could teach it** | `React` `Node.js / Express` `Java / Spring Boot` `Tesseract OCR` `NLP document classification` |
+| **AI & agents** | `GPT integration` `LangChain` `Agentic workflows` `Tool orchestration` `RAG` `Prompt engineering` |
+| **Web & API** | `TypeScript` `Next.js` `Python` `GraphQL / Apollo` `REST` `Tailwind` |
+| **Architecture** | `Distributed systems` `Microservices` `HLD / LLD` `Factory & config-driven design` |
+| **Infra & data** | `Docker` `Kubernetes` `Kafka` `RabbitMQ` `AWS` `Azure` `PostgreSQL` `MySQL` `MongoDB` `Prisma` |
+| **Web3 & identity** | `Hedera` `HCS` `DIDs` `W3C VCs (v2)` `Soulbound Tokens` |
 | **Sharpening now** | `AWS architecture` `Platform / DevOps depth` `Spec-driven development` `MCP server patterns` |
+
+<sub>Daily drivers: Claude Code · GitHub Copilot · Cursor</sub>
 
 ## How I work
 
